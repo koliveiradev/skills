@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "motionscript-studio-scene": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/skills/motionscript/scripts/cli.mjs", "mcp", "--surface", "scene"]
+    },
+    "motionscript-studio-library": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/skills/motionscript/scripts/cli.mjs", "mcp", "--surface", "library"]
+    }
+  }
+}

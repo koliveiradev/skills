@@ -1,0 +1,17 @@
+{
+  "name": "motionscript",
+  "owner": {
+    "name": "Motionscript",
+    "url": "https://motionscript.dev"
+  },
+  "description": "Motionscript skills for coding agents, versioned with the motionscript CLI.",
+  "plugins": [
+    {
+      "name": "motionscript",
+      "source": "./",
+      "description": "Make motion graphics and videos with Motionscript from your coding agent: the video document, the CLI work loop, motion craft, and the hand-off to the Motionscript app.",
+      "homepage": "https://motionscript.dev/docs",
+      "license": "Apache-2.0"
+    }
+  ]
+}

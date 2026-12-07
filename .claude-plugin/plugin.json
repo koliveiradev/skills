@@ -1,0 +1,14 @@
+{
+  "name": "motionscript",
+  "displayName": "Motionscript",
+  "description": "Make motion graphics, explainers, title cards and animated videos with Motionscript: write a video as JSON, check it, look at stills and render an mp4 headlessly through the motionscript CLI, and hand the project to the Motionscript app when it is installed.",
+  "version": "1.3.0",
+  "author": {
+    "name": "Motionscript",
+    "url": "https://motionscript.dev"
+  },
+  "homepage": "https://motionscript.dev/docs",
+  "repository": "https://github.com/motionscript-dev/skills",
+  "license": "Apache-2.0",
+  "keywords": ["video", "motion-graphics", "animation", "explainer", "render"]
+}
